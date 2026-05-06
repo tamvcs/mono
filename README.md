@@ -13,23 +13,6 @@
 ### What doesn't work
 - Instantaneous config editing
 
-# Gallery
-![Hollow hunger with dithering enabled](https://github.com/tamvcs/monolizer-java/assets/41315732/9e8d1453-c681-4b1e-9a21-8b78b76adb49)
-
-Hollow Hunger - Ironmouse @ 1:05 with dithering enabled
-
-![Hollow hunger with dithering disabled](https://github.com/tamvcs/monolizer-java/assets/41315732/e3c24557-5e17-46d7-8cf7-b9a9348cf80c)
-
-Hollow Hunger - Ironmouse @ 1:05 with dithering disabled
-
-![Dithering enabled](https://github.com/tamvcs/monolizer-java/assets/41315732/016ee90d-72f4-485b-8213-3624020f743b)
-
-Hollow Hunger - Ironmouse @ 2:50 with dithering enabled
-
-![full pixel](https://github.com/tamvcs/monolizer-java/assets/41315732/213d43ac-94cf-4e7b-ab7e-0c0b365b3f0b)
-
-Telecaster b boy (long ver.) - Kanata Amane @ 0:26 with full pixel and color enabled
-
 # Getting started
 ### Prerequisites
 - [Java 21 JRE](https://adoptium.net/temurin/releases/?version=21)
